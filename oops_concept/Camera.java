@@ -39,11 +39,11 @@ public class Main {
     public static void main(String[] args) {
         SmartPhone myPhone = new SmartPhone();
 
-        // Using Camera features
+        // Using features of Camera
         myPhone.takePhoto();
         myPhone.recordVideo();
 
-        // Using MusicPlayer features
+        // Using features of MusicPlayer
         myPhone.playMusic();
         myPhone.stopMusic();
     }
