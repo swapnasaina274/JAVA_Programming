@@ -9,8 +9,8 @@ public class FactorialRecursion {
         if (n == 0 || n == 1) {
             return 1;
         }
-        // Recursive call
-        return n * factorial(n - 1);
+       
+        return n * factorial(n - 1);  // Recursive call
     }
 
     public static void main(String[] args) {
