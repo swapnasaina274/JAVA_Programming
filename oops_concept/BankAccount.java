@@ -17,8 +17,8 @@ class BankAccount {
 
     // Main method to test the class
     public static void main(String[] args) {
-        // Creating an object and initializing it via the constructor
-        BankAccount account1 = new BankAccount("Aarav Sharma", 15000.50);
+        
+        BankAccount account1 = new BankAccount("Aarav Sharma", 15000.50);     // Creating an object and initializing it via the constructor
 
         // Displaying the details
         account1.displayAccountDetails();
